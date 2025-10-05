@@ -1,0 +1,26 @@
+{
+  "teachers": [
+    { "id": "t1", "name": "Bardia", "email": "bardia@solschoolofmusic.ca" },
+    { "id": "t2", "name": "Soheil", "email": "soheil@solschoolofmusic.ca" }
+  ],
+  "students": [
+    { "id": "s1", "name": "Alex", "hasPaid": true, "makeupLessons": 1, "totalSessions": 8, "currentSession": 1 },
+    { "id": "s2", "name": "Sara", "hasPaid": false, "makeupLessons": 0, "totalSessions": 8, "currentSession": 3 }
+  ],
+  "timeSlots": [
+    "11:00 AM","11:30 AM","12:00 PM","12:30 PM","1:00 PM","1:30 PM","2:00 PM","2:30 PM",
+    "3:00 PM","3:30 PM","4:00 PM","4:30 PM","5:00 PM","5:30 PM","6:00 PM","6:30 PM","7:00 PM","7:30 PM","8:00 PM","8:30 PM"
+  ],
+  "lessons": [
+    {
+      "id": "l1",
+      "studentId": "s1",
+      "teacherId": "t1",
+      "date": "2025-10-05",
+      "timeSlot": "4:00 PM",
+      "cancelled": false,
+      "isMakeup": false,
+      "sessionNumber": 1
+    }
+  ]
+}
